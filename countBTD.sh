@@ -3,7 +3,7 @@
 # This is a practice of my bash script skills
 #
 # Program:
-#	You input your .
+#	Input your birthday, and return the countdown to your next birthday.
 # History:
 # 2025/09/10	I-Tang Weng	
 # First release
